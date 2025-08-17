@@ -10,13 +10,12 @@ This project imlements the following tasks in the project:
 4. Speed estimation
 5. Dumps all these details into a CSV file
 
-![SCREENSHOT](https://github.com/bamwani/car-counting-and-speed-estimation-yolo-sort-python/blob/master/Screenshot1.png)
+![Video]()
 
-link to the original video: ~~https://youtu.be/PSf09R3D7Lo~~ | [updated gdrive link](https://drive.google.com/file/d/1G0e-Jz8b24az4Dwpyus9ln0c3jfaYt2V/view?usp=sharing)
+link to the original video:[ ~~https://youtu.be/PSf09R3D7Lo~~](https://www.youtube.com/watch?v=MNn9qKG2UFI)
 
-link to the ouput video: [gdrive link](https://drive.google.com/open?id=1Zci9i13Voo9KMhJQyygoZ-kYAVFiaoVQ)
+link to the ouput video: [gdrive link](https://drive.google.com/file/d/1rHSWRZwHPiKx6s_TxILviRqZlO2bh9Rm/view?usp=sharing)
 
-Note that there are 4 locations in the video and so the code(4 IFs), you can delete 3 and edit the first one according to your need.
 
 
 
