@@ -22,10 +22,7 @@ link to the ouput video: [gdrive link](https://drive.google.com/file/d/1rHSWRZwH
 
 # To run the project:
 
-1. Download the code or simply run:
-```
-$ git clone https://github.com/bamwani/car-counting-and-speed-estimation-yolo-sort-python 
-``` 
+1. Download the code :
 
 2. To install required dependencies, run:
 ```
